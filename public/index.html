@@ -137,7 +137,6 @@ nav a.on{--ic:#fff;--ib:#075c3d;color:#fff;background:linear-gradient(180deg,#11
   <a data-go="home" data-sc="spinc"><span>🎡</span>Daily lucky wheel<i>›</i></a>
   <a data-act="theme"><span>🌓</span>Dark / Light theme<i>›</i></a>
  </div>
- <div class="sup" data-act="support"><span style="font-size:26px">🛠️</span><div>Admin Support<small>Tap to chat on Telegram</small></div></div>
 </aside>
 
 <div id="rw" class="ov"><div class="rb"><div class="gf">🎁</div><h3>Reward Successfully <em>Claimed</em></h3><p id="rwp"></p><button class="btn rv full" id="rwg">GOT IT ›</button></div></div>
@@ -268,7 +267,7 @@ function gateAd(key){
 <script>
 /* ================= CONFIG ================= */
 const API_BASE='https://pepe-1-f2ra.onrender.com';   // Render server
-const BOT='PepeRewardsTg_Bot', SUP='https://t.me/AlexMorgan1101';
+const BOT='PepeRewardsTg_Bot';
 const CFG={tapBase:1,tapCap:300,maxLvl:10,minWd:7000,minRefs:4,minAds:4,adReward:60,friend:1000,task:300,rw:{},joinBonus:200,
  checkin:[50,75,100,150,200,250,300],wheel:[100,300,100,300,100,300,100,300],
  ranks:[['Tadpole',0],['Froglet',2000],['Hopper',10000],['Jumper',40000],['Alpha',120000],['Legend',400000]]};
@@ -550,7 +549,7 @@ $('mn').onclick=()=>{$('dn').textContent=$('nm').textContent;$('di').textContent
 $('dx').onclick=closeM;$('dov').onclick=closeM;
 $('dr').addEventListener('click',e=>{const a=e.target.closest('[data-go],[data-act]');if(!a)return;closeM();
  if(a.dataset.go){go(a.dataset.go);if(a.dataset.sc)setTimeout(()=>$(a.dataset.sc).scrollIntoView({behavior:'smooth',block:'center'}),180)}
- else if(a.dataset.act==='theme')toggle();else openLink(SUP)});
+ else if(a.dataset.act==='theme')toggle()});
 $('rwg').onclick=()=>$('rw').classList.remove('on');
 $('nm').textContent=(tgUser&&tgUser.first_name)||'Player';
 
